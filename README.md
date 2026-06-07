@@ -20,8 +20,6 @@ Connect With Me
 💼 LinkedIn: linkedin.com/in/giannis-bletsas
 
 🌐 Portfolio: https://gmpletsas.github.io/GiannisBletsa.github.io/
-
-📂 GitHub: github.com/gmpletsas
 <!--
 **Gmpletsas/Gmpletsas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
