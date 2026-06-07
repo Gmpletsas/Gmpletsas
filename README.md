@@ -19,7 +19,7 @@ Connect With Me
 
 💼 LinkedIn: linkedin.com/in/giannis-bletsas
 
-🌐 Portfolio: gmpletsas.github.io/GiannisBletsa.github.io
+🌐 Portfolio: gmpletsas.github.io/GiannisBletsa.github.io/
 
 📂 GitHub: github.com/gmpletsas
 <!--
